@@ -4,11 +4,11 @@ anyways the rest was a piece of cake literary , used some canva graphics and it 
 anyways yeah bet hacker card ive made based of looks and only looks.
 and yeah thats all igb
 
-##SCH
+## SCH
 <img width="448" height="284" alt="image" src="https://github.com/user-attachments/assets/534bc397-3f9b-4b3a-a881-a442fbad513f" />
 legit all there os 
 
-##pcb
+## PCB
 <img width="383" height="260" alt="image" src="https://github.com/user-attachments/assets/ef7831ce-b0ba-4221-ba7b-b6cff4541968" />
 BACK
 <img width="377" height="242" alt="image" src="https://github.com/user-attachments/assets/661c5891-1e0e-4d7b-ad0c-697b02b91cbe" />
