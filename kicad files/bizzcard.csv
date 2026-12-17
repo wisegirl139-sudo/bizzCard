@@ -1,0 +1,6 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"C1";"C_0603_1608Metric";1;"C 220n";;;
+2;"D1";"LED_0805_2012Metric";1;"LED";;;
+3;"J1";"KiCadAntenna (1)";1;"nfc antenna";;;
+4;"R1";"R_0603_1608Metric";1;"R--47 ohms";;;
+5;"U1";"QFN8P50_160X160X50L40X20N";1;"NT3H2111W0FHKH";;;
