@@ -3,6 +3,8 @@ A simple hacker card for Advent , i lied it was not simple. My KiCad didn't have
 anyways the rest was a piece of cake literary , used some canva graphics and it works woo
 anyways yeah bet hacker card ive made based of looks and only looks.
 and yeah thats all igb
+anyways , last few things so the technical stuff is heavily borrowed (time efficiency) from the guide the art is from all canva creators the arrangement and fixiing the antenna is all me and ye.
+
 
 ## SCH
 <img width="448" height="284" alt="image" src="https://github.com/user-attachments/assets/534bc397-3f9b-4b3a-a881-a442fbad513f" />
